@@ -1,4 +1,4 @@
-# CPU Load Balancer V3 (C++17 + Qt 6)
+# CPU Load Balancer (C++17 + Qt 6)
 
 A desktop Operating Systems project demonstrating application-level scheduling,
 a fixed worker pool, synchronization, work stealing, priority aging, dynamic task
