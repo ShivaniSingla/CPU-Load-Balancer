@@ -1,0 +1,10 @@
+# ninja log v7
+44	3663	8167711154463808	CPULoadBalancer_autogen/timestamp	b83e68b41a576e23
+44	3663	8167711154463808	CPULoadBalancer_autogen/mocs_compilation.cpp	b83e68b41a576e23
+44	3663	8167711154463808	C:/Users/singl/Downloads/CPU_Load_Balancer_OS/CPU_Load_Balancer_V3/build/CPULoadBalancer_autogen/timestamp	b83e68b41a576e23
+44	3663	8167711154463808	C:/Users/singl/Downloads/CPU_Load_Balancer_OS/CPU_Load_Balancer_V3/build/CPULoadBalancer_autogen/mocs_compilation.cpp	b83e68b41a576e23
+3772	5677	8167711156736301	CMakeFiles/CPULoadBalancer.dir/src/main.cpp.obj	9d1d90c122ad68ff
+3756	5682	8167711156565298	CMakeFiles/CPULoadBalancer.dir/CPULoadBalancer_autogen/mocs_compilation.cpp.obj	f5d4d508bad9f153
+3805	5861	8167711157070991	CMakeFiles/CPULoadBalancer.dir/src/engine.cpp.obj	dcc0297d333d8af4
+3788	6515	8167711156903707	CMakeFiles/CPULoadBalancer.dir/src/mainwindow.cpp.obj	9c4882a7168978d4
+6516	6849	8167711184182330	CPULoadBalancer.exe	1542c6d78b385142

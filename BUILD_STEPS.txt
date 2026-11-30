@@ -1,0 +1,12 @@
+CPU LOAD BALANCER V3 - QUICK START
+
+1. Extract CPU_Load_Balancer_V3.zip.
+2. Install Qt 6 Widgets, CMake, and a C++17 compiler.
+3. Open the extracted folder in Qt Creator.
+4. Select a Qt 6 Desktop kit and configure CMake.
+5. Build and run.
+6. Choose an algorithm, number of tasks, worker count and quantum.
+7. Start the simulation; try adding tasks while it runs.
+8. Repeat with FCFS, Round Robin and Priority and compare the metrics.
+
+Read README.md for detailed Windows and Linux build instructions.
